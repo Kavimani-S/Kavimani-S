@@ -1,103 +1,66 @@
+<div align="center">
 
-# Hi there, I'm Kavimani S 👋
+# Kavimani S
 
-**Associate AI Engineer** at **Tech Mahindra** with 2+ years of experience across backend systems and AI-powered applications. I specialize in building reliable, production-focused AI products—ranging from LLM-powered agents and RAG pipelines to multimodal search workflows and computer vision systems.
+### Associate AI Engineer · LLMs · RAG · AI Agents · Computer Vision
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kavimani-s)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavimani.sk04@gmail.com)
-[![AWS Certified](https://img.shields.io/badge/AWS%20Certified-AI%20Practitioner-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)]()
+Building production AI systems — conversational agents with tool use, multimodal search, and computer-vision pipelines.
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kavimani--s-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kavimani-s)
+[![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS_Certified-AI_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/certification/certified-ai-practitioner/)
+[![GitHub](https://img.shields.io/badge/GitHub-Kavimani--S-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kavimani-S)
 
-### 🚀 What I'm Working On
-* **Conversational AI & Agents:** Building backend architectures using Anthropic Claude, native tool use, and asynchronous workflows for chat, search, and virtual try-on.
-* **Multimodal Search & RAG:** Designing pipelines with SAM3 segmentation, FashionCLIP embeddings, and Qdrant vector databases for semantic text and image retrieval.
-* **Production AI Safety & Ops:** Implementing multi-stage image validation pipelines and containerizing services with Docker for AWS deployment.
+📍 Chennai, India · Associate AI Engineer @ Tech Mahindra (since Sep 2024)
 
----
-
-### 🛠️ Tech Stack
-
-* **Languages:** Python, SQL
-* **Backend:** FastAPI, Flask
-* **Generative AI:** LLMs, RAG, AI Agents, Prompt Engineering, OpenAI APIs, Anthropic Claude, Google Gemini, LangSmith
-* **AI / Computer Vision:** Deep Learning, Computer Vision, OpenCV
-* **Databases & Vector Stores:** PostgreSQL, Redis, Qdrant
-* **Cloud & DevOps:** AWS, GCP, Docker, Git, Linux, Shell Scripting
+</div>
 
 ---
 
-### 📌 Highlighted Projects
+## What I build
 
-* **[Production-Grade-RAG](https://github.com/Kavimani-S/Production-Grade-RAG)** — Building production-ready Retrieval-Augmented Generation workflows in Python.
-* **[Cadastria](https://github.com/Kavimani-S/Cadastria)** — Enhancing cadastral mapping using GIS and Python.
-* **[Emotion-Detection-in-Videos](https://github.com/Kavimani-S/Emotion-Detection-in-Videos)** — Computer vision pipeline for detecting emotions from video feeds.
-* **[Image-encryption-using-rubiks-cube-algorithm](https://github.com/Kavimani-S/Image-encryption-using-rubiks-cube-algorithm)** — Image security implementation using a Rubik's cube scrambling algorithm in Python.
-* **Samsung PRISM – Current & Dominant Hand Detection** — Collected 9,000+ smartphone sensor samples (accelerometer & gyroscope) and trained an LSTM model (~80% accuracy), optimized with TensorFlow Lite for on-device inference.
+- 🤖 **Conversational AI agents** — backend architecture with Anthropic Claude native tool use, asynchronous workflows, and human-approval gates for consequential actions
+- 🔎 **Multimodal search & RAG** — segmentation + image/text embeddings (FashionCLIP) over Qdrant for semantic product retrieval; grounded document Q&A with source-aware answers
+- 🛡️ **Production AI safety & ops** — multi-stage image validation (classifier + vision LLM), containerised services on AWS
+- 👁️ **Computer vision** — OpenCV/CNN defect detection; on-device LSTM hand detection (Samsung PRISM, ~80% accuracy, TensorFlow Lite)
 
----
+## Featured projects
 
-### 💼 Experience Snapshot
-* **Associate AI Engineer** @ *Tech Mahindra* (Sep 2024 – Present) | Chennai, India
-* **Computer Vision Intern** @ *Count AI* (May 2024 – Jul 2024) | Coimbatore, India — Built a real-time OpenCV & CNN defect detection system integrated with Arduino conveyor hardware, reducing manual inspection effort by 50%.
+| Project | What it shows |
+|---|---|
+| **[Production-Grade-RAG](https://github.com/Kavimani-S/Production-Grade-RAG)** | PDF ingestion → chunking → embeddings → Qdrant → grounded answers. Multi-provider LLMs (OpenAI · Claude · Gemini · Ollama), FastAPI + Inngest durable workflows, Streamlit UI, local-fallback resilience, deterministic idempotent ingestion |
+| **[Cadastria](https://github.com/Kavimani-S/Cadastria)** | Django + GIS application for cadastral mapping |
+| **[Emotion-Detection-in-Videos](https://github.com/Kavimani-S/Emotion-Detection-in-Videos)** | OpenCV + deep-learning emotion recognition from video |
+| **[Image Encryption — Rubik's Cube Algorithm](https://github.com/Kavimani-S/Image-encryption-using-rubiks-cube-algorithm)** | Image scrambling/encryption algorithm implementation in Python |
 
----
+## Tech stack
 
-### 🎓 Education & Certification
-* **B.E. in Computer Science** — Kumaraguru College of Technology (2020–2024) | CGPA: 8.4
-* **AWS Certified AI Practitioner** — Amazon Web Services
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...# Hi there, I'm Kavimani S 👋
+**Languages** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
-**Associate AI Engineer** at **Tech Mahindra** with 2+ years of experience across backend systems and AI-powered applications. I specialize in building reliable, production-focused AI products—ranging from LLM-powered agents and RAG pipelines to multimodal search workflows and computer vision systems.
+**GenAI** LLMs · RAG · Agentic AI · Prompt Engineering · LangChain · LangGraph · OpenAI · Anthropic Claude · Google Gemini · LangSmith
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kavimani-s)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavimani.sk04@gmail.com)
-[![AWS Certified](https://img.shields.io/badge/AWS%20Certified-AI%20Practitioner-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)]()
+**Backend** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) REST APIs · async workflows
 
----
+**AI / CV** Machine Learning · Deep Learning · Computer Vision · ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
-### 🚀 What I'm Working On
-* **Conversational AI & Agents:** Building backend architectures using Anthropic Claude, native tool use, and asynchronous workflows for chat, search, and virtual try-on.
-* **Multimodal Search & RAG:** Designing pipelines with SAM3 segmentation, FashionCLIP embeddings, and Qdrant vector databases for semantic text and image retrieval.
-* **Production AI Safety & Ops:** Implementing multi-stage image validation pipelines and containerizing services with Docker for AWS deployment.
+**Data** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) Qdrant · Chroma
 
----
+**Cloud & tools** ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) CI/CD · Linux
 
-### 🛠️ Tech Stack
+## Experience & education
 
-* **Languages:** Python, SQL
-* **Backend:** FastAPI, Flask
-* **Generative AI:** LLMs, RAG, AI Agents, Prompt Engineering, OpenAI APIs, Anthropic Claude, Google Gemini, LangSmith
-* **AI / Computer Vision:** Deep Learning, Computer Vision, OpenCV
-* **Databases & Vector Stores:** PostgreSQL, Redis, Qdrant
-* **Cloud & DevOps:** AWS, GCP, Docker, Git, Linux, Shell Scripting
+- **Associate AI Engineer — Tech Mahindra, Chennai** (Sep 2024 – present): LLM agents, multimodal search, virtual try-on backends, image-validation pipelines
+- **Computer Vision Intern — CountAI, Coimbatore** (2024): real-time OpenCV/CNN defect detection
+- **B.E. Computer Science — Kumaraguru College of Technology** (2024)
+- **AWS Certified AI Practitioner**
 
----
+## Currently
 
-### 📌 Highlighted Projects
+- 🔭 Deepening production RAG and agent evaluation/observability
+- 🌱 Exploring multi-agent orchestration patterns with LangGraph
+- 💬 Ask me about RAG architecture, tool-using agents, and taking AI features to production
 
-* **[Production-Grade-RAG](https://github.com/Kavimani-S/Production-Grade-RAG)** — Building production-ready Retrieval-Augmented Generation workflows in Python.
-* **[Cadastria](https://github.com/Kavimani-S/Cadastria)** — Enhancing cadastral mapping using GIS and Python.
-* **[Emotion-Detection-in-Videos](https://github.com/Kavimani-S/Emotion-Detection-in-Videos)** — Computer vision pipeline for detecting emotions from video feeds.
-* **[Image-encryption-using-rubiks-cube-algorithm](https://github.com/Kavimani-S/Image-encryption-using-rubiks-cube-algorithm)** — Image security implementation using a Rubik's cube scrambling algorithm in Python.
-* **Samsung PRISM – Current & Dominant Hand Detection** — Collected 9,000+ smartphone sensor samples (accelerometer & gyroscope) and trained an LSTM model (~80% accuracy), optimized with TensorFlow Lite for on-device inference.
+<div align="center">
 
----
+*Open to AI Engineer / GenAI Engineer roles — connect on [LinkedIn](https://linkedin.com/in/kavimani-s)*
 
-### 💼 Experience Snapshot
-* **Associate AI Engineer** @ *Tech Mahindra* (Sep 2024 – Present) | Chennai, India
-* **Computer Vision Intern** @ *Count AI* (May 2024 – Jul 2024) | Coimbatore, India — Built a real-time OpenCV & CNN defect detection system integrated with Arduino conveyor hardware, reducing manual inspection effort by 50%.
-
----
-
-### 🎓 Education & Certification
-* **B.E. in Computer Science** — Kumaraguru College of Technology (2020–2024) | CGPA: 8.4
-* **AWS Certified AI Practitioner** — Amazon Web Services
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
